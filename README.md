@@ -4,7 +4,7 @@
 - **Problem Statement Title** - *Occlusion-Aware 3D Scene Reconstruction in Partially Observable Real-World Environments*
 - **Team name** - *Tango_Golf_November*
 - **Team members (Names)** - *Gautam Singha*, *Nishi Chaudhary*
-- **Institute/College Name** - *Indian Institute of Guwahati*, *Guwahati, Assam-781039)*
+- **Institute/College Name** - *Indian Institute of Technology*, *Guwahati, Assam-781039)*
 - **Final Presentation Google Drive Link** - *https://drive.google.com/drive/folders/1Qn8ROsZasDrvRQzfJxha7c2WBegIQV28?usp=sharing*
 - **Full Submission Demo Video Link** - *(Upload the Demo video on Youtube as a public or unlisted video and share the link. Google Drive uploads for video is not allowed.)*
 - **Setup & Result Reproducibility Video Link** - *(Upload the Demo video on Youtube as a public or unlisted video and share the link. Google Drive uploads for video is not allowed.)*
