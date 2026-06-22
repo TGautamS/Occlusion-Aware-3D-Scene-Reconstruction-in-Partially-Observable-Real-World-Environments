@@ -11,12 +11,12 @@
 
 ### Project Artefacts
 
-- **Technical Documentation** - Inside docs folder.
+- **Technical Documentation** - Inside *docs* folder
 
-- **Source Code** - Inside src folder
-- **Models Used** - *Inside src folder*
-- **Models Published** - *Not applicable*
-- **Datasets Used** - *Inside docs folder*
-- **Datasets Published** - *Not applicable*
+- **Source Code** - Inside *src* folder
+- **Models Used** - Inside *src* folder
+- **Models Published** - Not applicable
+- **Datasets Used** - Inside *docs* folder
+- **Datasets Published** - Not applicable
 
 
